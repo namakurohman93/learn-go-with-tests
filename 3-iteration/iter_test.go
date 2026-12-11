@@ -15,9 +15,26 @@ func TestIteration(t *testing.T) {
 }
 
 func BenchmarkRepeat(b *testing.B) {
-	for b.Loop() {
-		Repeat("a", 5)
-	}
+	b.Run("benchmark 5", func(b *testing.B) {
+		for b.Loop() {
+			Repeat("a", 5)
+		}
+	})
+	b.Run("benchmark 64", func(b *testing.B) {
+		for b.Loop() {
+			Repeat("a", 64)
+		}
+	})
+	b.Run("benchmark 1024", func(b *testing.B) {
+		for b.Loop() {
+			Repeat("a", 1024)
+		}
+	})
+	b.Run("benchmark 100000", func(b *testing.B) {
+		for b.Loop() {
+			Repeat("a", 100000)
+		}
+	})
 }
 
 func ExampleRepeat() {
