@@ -1,3 +1,4 @@
+// Package arraysandslices is the fourth parth of learn go with tests
 package arraysandslices
 
 func Sum(numbers []int) int {

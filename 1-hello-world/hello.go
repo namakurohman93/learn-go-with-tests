@@ -1,3 +1,4 @@
+// Package helloworld is the first part of learn go with tests
 package helloworld
 
 const spanish = "Spanish"

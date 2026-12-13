@@ -1,3 +1,4 @@
+// Pakcage iteration is the third part of learn go with test
 package iteration
 
 import "strings"
