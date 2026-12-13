@@ -1,7 +1,5 @@
 package helloworld
 
-import "fmt"
-
 const spanish = "Spanish"
 const france = "France"
 const englishHelloPrefix = "Hello, "
@@ -26,8 +24,4 @@ func greetingPrefix(language string) (prefix string) {
 		prefix = englishHelloPrefix
 	}
 	return
-}
-
-func main() {
-	fmt.Println(Hello("world", ""))
 }
